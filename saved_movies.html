@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Popcorn Picks | Saved Movies</title>
+  <link rel="stylesheet" href="saved_movies.css">
+
+  <!-- SUPABASE v1 (STABLE) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@1.35.7/dist/umd/supabase.min.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🍿 Popcorn Picks</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="movie_recs.html">Movie Recommendations</a></li>
+      <li><a href="recently_viewed.html">Recently Viewed</a></li>
+      <li><a href="saved_movies.html">Saved</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <main class="saved-container">
+    <h1>Saved Movies</h1>
+    <p class="subtitle">Movies you’ve saved to watch later.</p>
+
+    <div id="loading">
+      <p>🍿 Loading your saved movies...</p>
+    </div>
+
+    <section id="saved-list" class="saved-grid"></section>
+  </main>
+
+  <!-- SCRIPT -->
+  <script src="saved_movies.js"></script>
+</body>
+</html>

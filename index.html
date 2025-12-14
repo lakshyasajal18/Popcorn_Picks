@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Popcorn Picks | Home</title>
+  <link rel="stylesheet" href="home.css">
+  <script defer src="home.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      🍿 Popcorn Picks
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="movie_recs.html">Movie Recommendations</a></li>
+      <li><a href="recently_viewed.html">Recently Viewed</a></li>
+      <li><a href="saved_movies.html">Saved</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="home-container">
+
+    <section class="welcome-section">
+      <h1>Welcome to Popcorn Picks</h1>
+      <p>
+        Your cozy corner for discovering movies based on your mood, language,
+        and taste. No endless scrolling. Just good picks and popcorn vibes.
+      </p>
+      <!-- MOVIE MOOD TEASER -->
+        <div class="mood-box">
+        <h3 id="movie-mood">Tonight’s movie mood is loading...</h3>
+        </div>
+
+        <!-- TRENDING MOVIE PREVIEW -->
+        <div class="trending-box">
+        <h3>🍿 Trending Right Now</h3>
+
+        <div class="trending-content">
+        <img id="trending-poster" alt="Trending movie poster">
+        <p id="trending-movie">Fetching a popular pick...</p>
+        </div>
+
+      <div class="home-buttons">
+        <button id="go-to-recs">Find a Movie 🍿</button>
+        <button id="go-to-about">Learn More</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Made for movie nights 🎬</p>
+  </footer>
+
+</body>
+</html>

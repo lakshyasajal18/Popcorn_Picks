@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Popcorn Picks | About</title>
+  <link rel="stylesheet" href="about.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🍿 Popcorn Picks</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="movie_recs.html">Movie Recommendations</a></li>
+      <li><a href="recently_viewed.html">Recently Viewed</a></li>
+      <li><a href="saved_movies.html">Saved</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="about-container">
+
+    <h1>About Popcorn Picks</h1>
+
+    <section class="about-section interactive-popcorn">
+      <span class="popcorn-third">🍿</span>
+      <h2>What is Popcorn Picks?</h2>
+      <p>
+        Popcorn Picks is a movie discovery web application designed to help users
+        find movies they are more likely to enjoy by filtering recommendations
+        based on genre and language preferences.
+      </p>
+      <p>
+        Instead of presenting a static list, the application dynamically retrieves
+        movie data, streaming availability, and trailers in real time using
+        third-party APIs.
+      </p>
+    </section>
+
+    <section class="about-section interactive-popcorn">
+      <span class="popcorn-third">🍿</span>
+      <h2>APIs Used</h2>
+      <ul>
+        <li><strong>TMDb API:</strong> Provides genres, languages, ratings, and posters.</li>
+        <li><strong>Watchmode API:</strong> Provides streaming, rental, purchase availability, and trailers.</li>
+        <li><strong>Supabase:</strong> Stores recently viewed and saved movies.</li>
+      </ul>
+    </section>
+
+    <section class="about-section interactive-popcorn">
+      <span class="popcorn-third">🍿</span>
+      <h2>How Supabase Is Used</h2>
+      <p>
+        Supabase enables persistent data storage beyond the current browser session.
+        When a user interacts with a movie recommendation, that interaction is
+        stored along with metadata such as rating, language, and timestamp.
+      </p>
+      <p>
+        This data is then retrieved to populate the Recently Viewed and Saved pages,
+        demonstrating full-stack integration.
+      </p>
+    </section>
+
+    <section class="about-section interactive-popcorn">
+      <span class="popcorn-third">🍿</span>
+      <h2>System Architecture Flow</h2>
+      <ol class="architecture-flow">
+        <li>User selects genre and language preferences.</li>
+        <li>Frontend fetches movie data from TMDb.</li>
+        <li>Streaming availability is validated using Watchmode.</li>
+        <li>User interactions are stored in Supabase.</li>
+        <li>Stored data is retrieved to personalize future views.</li>
+      </ol>
+    </section>
+
+    <section class="about-section interactive-popcorn">
+      <span class="popcorn-third">🍿</span>
+      <h2>Why This Matters</h2>
+      <p>
+        By combining multiple APIs with a backend database, Popcorn Picks demonstrates
+        how modern web applications integrate external services with persistent user
+        state to improve user experience.
+      </p>
+    </section>
+
+  </main>
+
+</body>
+</html>

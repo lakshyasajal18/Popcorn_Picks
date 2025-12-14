@@ -1,0 +1,162 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fff7e6;
+  color: #4a341f;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background-color: #ffd166;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 28px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.nav-logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2b1a12;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 26px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #2b1a12;
+  position: relative;
+}
+
+/* Hover underline */
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background-color: #b11226;
+  transition: width 0.25s ease;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+
+/* MAIN */
+.about-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.about-container h1 {
+  margin-bottom: 30px;
+}
+
+/* SECTION BASE */
+.about-section {
+  margin-bottom: 35px;
+}
+
+.about-section h2 {
+  margin-bottom: 10px;
+}
+
+.about-section p,
+.about-section li {
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.about-section ul,
+.architecture-flow {
+  padding-left: 20px;
+}
+
+/* INTERACTIVE POPCORN EFFECT */
+.interactive-popcorn {
+  position: relative;
+  padding: 20px;
+  border-radius: 16px;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    background-color 0.35s ease;
+}
+
+.interactive-popcorn:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+  background-color: rgba(255, 209, 102, 0.18);
+}
+
+/* POPCORN PARTICLES */
+.interactive-popcorn::before,
+.interactive-popcorn::after {
+  content: "🍿";
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  font-size: 1.2rem;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.interactive-popcorn::before {
+  right: 44px;
+}
+
+.interactive-popcorn:hover::before {
+  animation: pop-float 0.9s ease forwards;
+}
+
+.interactive-popcorn:hover::after {
+  animation: pop-float 0.9s ease 0.2s forwards;
+}
+
+/* THIRD POPCORN */
+.popcorn-third {
+  position: absolute;
+  top: 12px;
+  right: 68px;
+  font-size: 1.2rem;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.interactive-popcorn:hover .popcorn-third {
+  animation: pop-float 0.9s ease 0.4s forwards;
+}
+
+/* KEYFRAMES */
+@keyframes pop-float {
+  0% {
+    transform: translateY(0) scale(0.6);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  60% {
+    transform: translateY(-28px) scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-46px) scale(0.8);
+    opacity: 0;
+  }
+}

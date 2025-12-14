@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Popcorn Picks | Recently Viewed</title>
+  <link rel="stylesheet" href="recently_viewed.css">
+  <script type="module" src="recently_viewed.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🍿 Popcorn Picks</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="movie_recs.html">Movie Recommendations</a></li>
+      <li><a href="recently_viewed.html">Recently Viewed</a></li>
+      <li><a href="saved_movies.html">Saved</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="recent-container">
+    <h1>Recently Viewed Movies</h1>
+    <p class="subtitle">
+      Movies you’ve explored recently. Pick up where you left off.
+    </p>
+
+    <!-- LOADING -->
+    <div id="loading" class="loading">
+      <div class="popcorn">🍿🍿🍿</div>
+      <p>Loading your recently viewed movies...</p>
+    </div>
+
+    <!-- MOVIE LIST -->
+    <section id="recent-list" class="recent-grid"></section>
+    <!-- DETAILS -->
+    <section id="movie-details" class="details-box"></section>
+  </main>
+
+</body>
+</html>

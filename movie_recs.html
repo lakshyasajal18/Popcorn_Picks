@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Popcorn Picks | Movie Recommendations</title>
+  <link rel="stylesheet" href="movie_recs.css">
+  <script type="module" src="movie_recs.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🍿 Popcorn Picks</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="movie_recs.html">Movie Recommendations</a></li>
+      <li><a href="recently_viewed.html">Recently Viewed</a></li>
+      <li><a href="saved_movies.html">Saved</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="recs-container">
+
+    <h1>Find Your Next Movie</h1>
+    <p class="subtitle">Pick a genre and language. We’ll bring the popcorn.</p>
+
+    <!-- CONTROLS -->
+    <div class="controls-box">
+      <label>
+        Genre
+        <select id="genre-select">
+          <option value="">Select genre</option>
+        </select>
+      </label>
+
+      <label>
+        Language
+        <select id="language-select">
+          <option value="">Select language</option>
+        </select>
+      </label>
+
+      <button id="get-recs">Get Recommendations 🍿</button>
+    </div>
+
+    <!-- LOADING -->
+    <div id="loading" class="loading hidden">
+      <div class="popcorn">🍿🍿🍿</div>
+      <p>Finding great movies...</p>
+    </div>
+
+    <!-- RESULTS -->
+    <section id="results" class="results-box"></section>
+
+    <!-- DETAILS -->
+    <section id="movie-details" class="details-box"></section>
+
+  </main>
+
+</body>
+</html>

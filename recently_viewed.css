@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fff7e6;
+  color: #4a341f;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background-color: #ffd166;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 28px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.nav-logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2b1a12;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 26px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #2b1a12;
+  position: relative;
+}
+
+/* Hover underline */
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background-color: #b11226;
+  transition: width 0.25s ease;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+/* MAIN */
+.recent-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.subtitle {
+  margin-bottom: 30px;
+  opacity: 0.85;
+}
+
+/* LOADING */
+.loading {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.popcorn {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* GRID */
+.recent-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.movie-card {
+  background: white;
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.movie-card h3 {
+  font-size: 1rem;
+  margin: 10px 0 5px;
+}
+
+.movie-card p {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+/* DETAILS BOX */
+.details-box {
+  margin-top: 50px;
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.details-box iframe {
+  width: 100%;
+  max-width: 560px;
+  height: 315px;
+  border-radius: 12px;
+  margin: 20px auto;
+  display: block;
+}
+
+.details-box h2 {
+  margin-bottom: 15px;
+}
+
+.streaming {
+  margin-top: 15px;
+  font-weight: 500;
+}
